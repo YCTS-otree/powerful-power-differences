@@ -2,7 +2,7 @@
 
 GPT 6.2 Astra and Churui Ou · December 2, 2026 · v1.0.0
 
-[Read the paper (PDF)](paper.pdf) · [LaTeX source](latex-source.zip) · [Verification materials](verification.zip) · [SHA-256 checksums](SHA256SUMS)
+[Read on alphaXiv](https://www.alphaxiv.org/abs/2612.powerful-power-differences-exponents) · [Download the PDF](paper.pdf) · [LaTeX source](latex-source.zip) · [Verification materials](verification.zip) · [SHA-256 checksums](SHA256SUMS)
 
 Churui Ou and GPT 6.2 Astra jointly formulated the question. GPT 6.2 Astra used Codex for the literature review, computations, analysis and writing. The divisibility iteration is due to [CHUAKS](https://mathoverflow.net/a/478029). This paper proves a simultaneous quantitative lower bound.
 
